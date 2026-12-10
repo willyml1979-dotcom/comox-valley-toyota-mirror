@@ -1,7 +1,7 @@
 {
   "dealership": "Comox Valley Toyota",
-  "generated_at": "2026-12-10T13:03:30",
-  "vehicle_count": 222,
+  "generated_at": "2026-12-10T13:20:06",
+  "vehicle_count": 235,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1150,45 +1150,34 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota Highlander ",
-      "vin": "5TDKDRBH7TS618566",
+      "name": "2026 Toyota Highlanderin Courtenay",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/0de756948905.html",
       "year": 2026,
       "make": "Toyota",
-      "model": "Highlander",
+      "model": "Highlanderin Courtenay",
       "condition": "new",
-      "price": 68863.0,
+      "price": 54555.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota Highlander ",
-      "vin": "5TDKBRCH2TS734973",
+      "name": "2026 Toyota Highlander Hybridin Courtenay",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/56a413b51297.html",
       "year": 2026,
       "make": "Toyota",
       "model": "Highlander",
       "condition": "new",
-      "price": 56765.0,
+      "price": 57855.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota Land Cruiserin Courtenay",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/6bb1ebc57446.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Land Cruiserin Courtenay",
-      "condition": "new",
-      "price": 74575.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Toyota Miraiin Courtenay",
+      "name": "2026 Toyota Camryin Courtenay",
+      "vin": "4T1DBADK9TU567863",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/4cf55491116e.html",
       "year": 2026,
       "make": "Toyota",
-      "model": "Miraiin Courtenay",
+      "model": "Camryin Courtenay",
       "condition": "new",
-      "price": 57280.0,
+      "price": 38025.0,
       "price_currency": "CAD"
     },
     {
@@ -1384,6 +1373,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2026 Toyota Corolla Cross LEin Courtenay",
+      "vin": "7MUCAAAG3TV233227",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/c13af113f8c1.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Corolla Cross",
+      "condition": "new",
+      "price": 32815.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2026 Toyota Crown Signia Limitedin Courtenay",
       "vin": "JTDACAAJ0T3050814",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/0bf39b7f571a.html",
@@ -1392,17 +1392,6 @@
       "model": "Crown Signia",
       "condition": "new",
       "price": 60485.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Toyota Crown Signia Limitedin Courtenay",
-      "vin": "JTDACAAJXT3057432",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/82ba2aa876a6.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Crown Signia",
-      "condition": "new",
-      "price": 62560.0,
       "price_currency": "CAD"
     },
     {
@@ -1435,7 +1424,7 @@
       "make": "Toyota",
       "model": "GR Corolla",
       "condition": "new",
-      "price": 59727.0,
+      "price": 59227.0,
       "price_currency": "CAD"
     },
     {
@@ -1538,28 +1527,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Toyota RAV4 Plug-In Hybrid XSEin Courtenay",
-      "vin": "JTM7ERAV8TD028902",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/5ab0f5908972.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "RAV4 Plug-In Hybrid",
-      "condition": "new",
-      "price": 58885.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Toyota RAV4 Plug-In Hybrid XSEin Courtenay",
-      "vin": "JTM7ERAV5TJ036473",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/a36ad7093205.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "RAV4 Plug-In Hybrid",
-      "condition": "new",
-      "price": 61280.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Toyota RAV4 Plug-In Hybrid SEin Courtenay",
       "vin": "JTM7ERAV1TJ051780",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/322df9f0d699.html",
@@ -1634,17 +1601,6 @@
       "model": "Tacoma",
       "condition": "new",
       "price": 77126.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Toyota Tacoma Basein Courtenay",
-      "vin": "3TYLB5JN2TT137039",
-      "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/12468e158e82.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Tacoma",
-      "condition": "new",
-      "price": 61707.0,
       "price_currency": "CAD"
     },
     {
@@ -1736,6 +1692,83 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2026 Toyota Tacoma Basein Courtenay",
+      "vin": "3TYLB5JN9TT163475",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/fd6ca43c0466.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "new",
+      "price": 50905.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Toyota Tacoma Basein Courtenay",
+      "vin": "3TYLB5JN5TT158306",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/1c6eafdfcb5b.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "new",
+      "price": 62535.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Toyota Tacoma Basein Courtenay",
+      "vin": "3TYLB5JN5TT161898",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/55f1617574e1.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "new",
+      "price": 53845.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Toyota Tacoma Basein Courtenay",
+      "vin": "3TYLE5JN7TT162199",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/7ad49dd3b5e0.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "new",
+      "price": 56199.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Toyota Tacoma Basein Courtenay",
+      "vin": "3TYLB5JN3TT166081",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/265305bd6851.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "new",
+      "price": 62461.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Toyota Tacoma Basein Courtenay",
+      "vin": "3TYLB5JN7TT161997",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/2263a17e366a.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "new",
+      "price": 62461.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Toyota Tacoma Basein Courtenay",
+      "vin": "3TYLB5JN7TT161451",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/dd41d1c38016.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "new",
+      "price": 51505.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2026 Toyota Tundra SRin Courtenay",
       "vin": "5TFLA5DB3TX339236",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/1c7bf002e220.html",
@@ -1809,6 +1842,17 @@
       "model": "GR86in Courtenay",
       "condition": "new",
       "price": 36350.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Land Cruiserin Courtenay",
+      "vin": "JTEABFAJ5VK091637",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/6bb1ebc57446.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Land Cruiserin Courtenay",
+      "condition": "new",
+      "price": 74690.0,
       "price_currency": "CAD"
     },
     {
@@ -1995,6 +2039,50 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2027 Toyota C-HR SEin Courtenay",
+      "vin": "JTMABABD7VJ043899",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/98af11173301.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 47175.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Toyota C-HR SEin Courtenay",
+      "vin": "JTMABABD5VJ046042",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/6a1934dd2b68.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 46825.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Toyota C-HR SEin Courtenay",
+      "vin": "JTMABABDXVJ046439",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/a21efc40ace3.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 46825.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Toyota C-HR XSEin Courtenay",
+      "vin": "JTMAAAAD1VJ038931",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/93a6a1e94e6b.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 56880.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2027 Toyota Camry XSEin Courtenay",
       "vin": "4T1DBADK5VU075639",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/f4facb5c28b8.html",
@@ -2003,6 +2091,28 @@
       "model": "Camry",
       "condition": "new",
       "price": 48665.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Toyota Camry SEin Courtenay",
+      "vin": "4T1DAACK5VU381650",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/ba20d3f68aef.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Camry",
+      "condition": "new",
+      "price": 37770.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Toyota Camry Se Upgradein Courtenay",
+      "vin": "4T1DBADK1VU571828",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/256fd6dfd30d.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Camry",
+      "condition": "new",
+      "price": 41115.0,
       "price_currency": "CAD"
     },
     {
@@ -2036,6 +2146,17 @@
       "model": "Corolla",
       "condition": "new",
       "price": 30676.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Toyota Corolla LEin Courtenay",
+      "vin": "5YFB4MDE1VP530081",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/30546f42c557.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Corolla",
+      "condition": "new",
+      "price": 28160.0,
       "price_currency": "CAD"
     },
     {
@@ -2138,6 +2259,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2027 Toyota Prius Plug-In Hybrid SEin Courtenay",
+      "vin": "JTDACACU2V3091679",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/11fc07be01e2.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Prius Prime",
+      "condition": "new",
+      "price": 42940.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2027 Toyota bZ XLEin Courtenay",
       "vin": "JTMADAFB0VA015834",
       "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/0449e8b2483b.html",
@@ -2201,6 +2333,17 @@
       "model": "bZ",
       "condition": "new",
       "price": 55685.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Toyota bZ XLEin Courtenay",
+      "vin": "JTMADAFB1VA018533",
+      "url": "https://willyml1979-dotcom.github.io/comox-valley-toyota-mirror/new/8287dd27348f.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "bZ",
+      "condition": "new",
+      "price": 55335.0,
       "price_currency": "CAD"
     },
     {
